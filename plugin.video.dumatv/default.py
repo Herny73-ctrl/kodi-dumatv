@@ -115,13 +115,12 @@ def login_device():
             % (code, info.get('url', '')))
     dlg = xbmcgui.DialogProgress()
     dlg.create('DumaTV – belépés TV-kóddal', text)
-    mon = xbmc.Monitor()
     start = time.time()
     try:
-        while time.time() - start < 180 and not dlg.iscanceled() and not mon.abortRequested():
+        # Monitor nélkül: a TVision Kodi-futtatóján plugin-futásnál az abortRequested() mindig igaz, a ciklus így soha nem kérdezett volna le
+        while time.time() - start < 180 and not dlg.iscanceled():
             dlg.update(int((time.time() - start) / 1.8))
-            if mon.waitForAbort(5):
-                break
+            time.sleep(5)
             try:
                 resp = api('/checktvlogin', data={'tvLoginToken': code})
             except ApiError as e:

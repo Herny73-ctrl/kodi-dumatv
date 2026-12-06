@@ -7,7 +7,7 @@ A [dumatv.hu](https://dumatv.hu) tartalmai Kodiban: legújabb videók, sorozatok
 ## Telepítés
 
 **Közvetlenül zipből (Kodi 19+):** töltsd le a
-[`plugin.video.dumatv-0.1.3.zip`](https://github.com/Herny73-ctrl/kodi-dumatv/raw/main/zips/plugin.video.dumatv/plugin.video.dumatv-0.1.3.zip)
+[`plugin.video.dumatv-0.1.4.zip`](https://github.com/Herny73-ctrl/kodi-dumatv/raw/main/zips/plugin.video.dumatv/plugin.video.dumatv-0.1.4.zip)
 fájlt, majd Kodi → Addonok → Telepítés zip-fájlból.
 
 **Forrásként (automatikus frissítésekhez):** Kodi → Beállítások → Fájlkezelő → Forrás hozzáadása →
